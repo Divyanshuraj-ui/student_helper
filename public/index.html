@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Academic Assistant</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__content">
+      <h1>AI Academic Assistant</h1>
+      <p>Your all-in-one student companion for learning, planning, assignments, stress relief, and career growth.</p>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab active" data-target="explainer">Topic Explainer</button>
+      <button class="tab" data-target="planner">Study Planner</button>
+      <button class="tab" data-target="assignment">Assignment Helper</button>
+      <button class="tab" data-target="stress">Stress Detector</button>
+      <button class="tab" data-target="career">Career Roadmap</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="explainer" class="panel active" aria-labelledby="Topic Explainer">
+      <h2>AI Topic Explainer</h2>
+      <p>Enter any academic topic and get a simple explanation, helpful diagrams, examples, and quiz questions.</p>
+      <form id="explainer-form" class="card">
+        <label for="topic-input">Topic</label>
+        <input id="topic-input" type="text" placeholder="Explain neural networks" required>
+        <button type="submit">Generate Explanation</button>
+      </form>
+      <div id="explainer-output" class="output"></div>
+    </section>
+
+    <section id="planner" class="panel" aria-labelledby="Smart Study Planner">
+      <h2>Smart Study Planner</h2>
+      <p>Create a study plan with daily timetables, revision schedules, and focus on weak topics.</p>
+      <form id="planner-form" class="card">
+        <label for="subjects-input">Subjects (comma separated)</label>
+        <input id="subjects-input" type="text" placeholder="Math, Biology, Physics" required>
+
+        <label for="exam-date-input">Exam Date</label>
+        <input id="exam-date-input" type="date" required>
+
+        <label for="free-hours-input">Free Hours Per Day</label>
+        <input id="free-hours-input" type="number" min="1" max="12" value="3" required>
+
+        <button type="submit">Create Study Plan</button>
+      </form>
+      <div id="planner-output" class="output"></div>
+    </section>
+
+    <section id="assignment" class="panel" aria-labelledby="Assignment Helper">
+      <h2>Assignment Helper</h2>
+      <p>Paste your assignment question and get a summary, structure, references, and safe writing tips.</p>
+      <form id="assignment-form" class="card">
+        <label for="assignment-input">Assignment Question</label>
+        <textarea id="assignment-input" rows="4" placeholder="Describe the role of photosynthesis in plant growth." required></textarea>
+        <button type="submit">Help Me</button>
+      </form>
+      <div id="assignment-output" class="output"></div>
+    </section>
+
+    <section id="stress" class="panel" aria-labelledby="Stress Detector">
+      <h2>Stress Detector</h2>
+      <p>Choose how you feel and get quick exercises, break suggestions, and motivation.</p>
+      <div class="card mood-buttons">
+        <button class="mood-btn" data-mood="stressed">😰 Stressed</button>
+        <button class="mood-btn" data-mood="confused">😕 Confused</button>
+        <button class="mood-btn" data-mood="tired">😴 Tired</button>
+      </div>
+      <div id="stress-output" class="output"></div>
+    </section>
+
+    <section id="career" class="panel" aria-labelledby="Career Roadmap">
+      <h2>Career Roadmap</h2>
+      <p>Select your goal and discover the skills, free courses, project ideas, and internship path.</p>
+      <form id="career-form" class="card">
+        <label for="goal-input">Career Goal</label>
+        <input id="goal-input" type="text" placeholder="I want to become a Data Scientist" required>
+        <button type="submit">Build Roadmap</button>
+      </form>
+      <div id="career-output" class="output"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>AI Academic Assistant · Built to help students learn smarter.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
